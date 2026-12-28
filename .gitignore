@@ -3,3 +3,5 @@ node_modules
 wcl-state.json
 wow-token-state.json
 temp-invites-state.json
+
+#repomix-output.xml
